@@ -10,6 +10,10 @@ Generate a colorful pixel-art planet map and a fictional civilization using Pyth
 
 Python 3.9 or newer.
 
+## Related project
+
+Prefer exploring in your browser? Check out [WorldSmith](https://github.com/c0ldstart/worldsmith), the HTML, CSS, and JavaScript version of this worldbuilding idea.
+
 ## Run
 
 Open PowerShell in this folder and run:
